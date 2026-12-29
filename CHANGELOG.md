@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- docs: 按 git 历史补 CHANGELOG
+
+
 ## v0.1.0
 _发布日期：2026-11-18_
 
